@@ -8,7 +8,7 @@ The chatbot covers a wide range of activities, including sports, arts, cultural 
 
 Developed using Python, Knowvia combines an interactive chatbot system with a user-friendly graphical interface to make information retrieval simple and accessible. Its structured responses help students understand the requirements without having to manually search through lengthy university documents and guidelines.
 
-The primary objective of Knowvia is to reduce confusion, save students' time, and improve awareness of the KTU Activity Points system. By making information more accessible, it encourages students to actively participate in extracurricular and skill-development activities.
+The primary objective of Knowvia is to reduce confusion, save students' time, and improve awareness of the KTU Activity Points system. By making information more accessible, it encourages students to actively participate in extracurricular and skill-development activities..
 
 **Knowvia aims to transform the way students access activity-point information through simplicity, accessibility, and intelligent assistance.**
 
